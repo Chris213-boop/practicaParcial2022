@@ -20,7 +20,7 @@
                     <div *ngFor="let sesion of carrera.sessions" >
                         {{sesion.id}} -
                         {{sesion.session_name}}
-                        <button class="btn btn-primary my-2">Ver Posiciones</button>
+                        <button class="btn btn-primary my-2" (click)="obtenerSesiones()">Ver Posiciones</button>
                     </div>
                 </td>
             </tr>

@@ -30,5 +30,9 @@ export class Formula1 {
   }
 
 
+  obtenerSesiones(){
+    
+  }
+
 
 }
