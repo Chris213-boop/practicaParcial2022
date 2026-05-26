@@ -1,0 +1,30 @@
+<div class="container">
+    <button class="btn btn-warning my-3" (click)="obtenerF1()">Obtener Informacion de la F1</button>
+
+    <input class="form-control form-control-lg my-3" type="number" placeholder="ej: 2024" aria-label=".form-control-lg example" [(ngModel)]="anio">
+
+
+    <table class="table table-bordered border-primary">
+        <thead>
+            <tr>
+                <th scope="col">Race id</th>
+                <th scope="col">Carrera (race)</th>
+                <th scope="col">Sesiones(season)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let carrera of carreras.results">
+                <td>{{carrera.race_id}}</td>
+                <td>{{carrera.name}}</td>
+                <td>
+                    <div *ngFor="let sesion of carrera.sessions" >
+                        {{sesion.id}} -
+                        {{sesion.session_name}}
+                        <button class="btn btn-primary my-2">Ver Posiciones</button>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
